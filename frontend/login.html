@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login | Kiddos</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+:root{
+--blue:#29b6e8;
+--green:#8dc63f;
+--orange:#f7941d;
+--purple:#7b5ea7;
+--dark:#2c3e50;
+}
+
+body{
+
+background:linear-gradient(rgba(41,182,232,.25),rgba(41,182,232,.25)),
+url("images/login-bg.jpg");
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+height:100vh;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+}
+
+.login-container{
+
+width:1000px;
+max-width:95%;
+
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+display:flex;
+
+box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+}
+
+.left{
+
+width:50%;
+
+background:linear-gradient(rgba(41,182,232,.75),rgba(41,182,232,.75)),
+url("images/login-bg.jpg");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+padding:40px;
+text-align:center;
+color:white;
+
+}
+
+.left h1{
+
+font-size:42px;
+font-family:'Nunito',sans-serif;
+
+margin-bottom:15px;
+
+}
+
+.left p{
+
+font-size:17px;
+line-height:28px;
+
+}
+
+.right{
+
+width:50%;
+
+padding:50px;
+
+}
+
+.logo{
+
+font-family:'Nunito',sans-serif;
+font-size:35px;
+font-weight:900;
+color:var(--blue);
+
+margin-bottom:10px;
+
+}
+
+.right h2{
+
+font-size:32px;
+
+margin-bottom:8px;
+
+color:var(--dark);
+
+}
+
+.subtitle{
+
+color:#777;
+
+margin-bottom:35px;
+
+}
+
+.input-box{
+
+margin-bottom:22px;
+
+}
+
+.input-box label{
+
+display:block;
+
+margin-bottom:8px;
+
+font-weight:600;
+
+}
+
+.input-box input{
+
+width:100%;
+
+padding:14px;
+
+border:1px solid #ddd;
+
+border-radius:10px;
+
+font-size:15px;
+
+outline:none;
+
+transition:.3s;
+
+}
+
+.input-box input:focus{
+
+border-color:var(--blue);
+
+box-shadow:0 0 10px rgba(41,182,232,.3);
+
+}
+
+.options{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+margin-bottom:25px;
+
+font-size:14px;
+
+}
+
+.options a{
+
+text-decoration:none;
+
+color:var(--blue);
+
+}
+
+.login-btn{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+border-radius:30px;
+
+background:var(--blue);
+
+color:white;
+
+font-size:17px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.login-btn:hover{
+
+background:#199fd1;
+
+transform:translateY(-2px);
+
+}
+
+.register{
+
+margin-top:25px;
+
+text-align:center;
+
+}
+
+.register a{
+
+text-decoration:none;
+
+font-weight:bold;
+
+color:var(--orange);
+
+}
+
+.social{
+
+margin-top:30px;
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+}
+
+.social button{
+
+width:45px;
+height:45px;
+
+border:none;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:18px;
+
+background:#f4f4f4;
+
+transition:.3s;
+
+}
+
+.social button:hover{
+
+background:var(--blue);
+
+color:white;
+
+}
+
+@media(max-width:850px){
+
+.login-container{
+
+flex-direction:column;
+
+}
+
+.left,.right{
+
+width:100%;
+
+}
+
+.left{
+
+height:260px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<div class="left">
+
+<div>
+
+<h1>Welcome Back!</h1>
+
+<p>
+
+Continue your learning journey with Kiddos.<br>
+
+Login to access your dashboard, courses and activities.
+
+</p>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<a href="home.html" class="logo">
+
+Kiddos
+
+</a>
+
+<h2>Login</h2>
+
+<p class="subtitle">
+
+Sign in to your account
+
+</p>
+
+<form id="loginForm">
+
+<div class="input-box">
+
+<label>Email Address</label>
+
+<input type="email" placeholder="Enter Email" required>
+
+</div>
+
+<div class="input-box">
+
+<label>Password</label>
+
+<input type="password" placeholder="Enter Password" required>
+
+</div>
+
+<div class="options">
+
+<label>
+
+<input type="checkbox">
+
+Remember Me
+
+</label>
+
+<a href="#">Forgot Password?</a>
+
+</div>
+
+<button type="submit" class="login-btn">
+
+LOGIN
+
+</button>
+
+</form>
+
+<div class="register">
+
+Don't have an account?
+
+<a href="registration.html">
+
+Register Now
+
+</a>
+
+</div>
+
+<div class="social">
+
+<button>G</button>
+
+<button>f</button>
+
+<button>X</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+document.getElementById("loginForm").addEventListener("submit", async function(e){
+
+    e.preventDefault();
+
+    const email = document.querySelector('input[type="email"]').value;
+    const password = document.querySelector('input[type="password"]').value;
+
+    try{
+
+        const response = await fetch("http://localhost:5000/login",{
+
+            method:"POST",
+
+            headers:{
+                "Content-Type":"application/json"
+            },
+
+            body:JSON.stringify({
+                email,
+                password
+            })
+
+        });
+
+        const data = await response.json();
+
+        if(data.success){
+
+            alert(data.message);
+
+            localStorage.setItem("user", JSON.stringify(data.user));
+
+            window.location.href="dashboard.html";
+
+        }else{
+
+            alert(data.message);
+
+        }
+
+    }catch(error){
+
+        console.log(error);
+        alert("Server Error");
+
+    }
+
+});
+</script>
+</body>
+</html>
